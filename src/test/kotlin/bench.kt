@@ -17,6 +17,7 @@ import kotlinx.benchmark.Warmup
 open class MyClass {
     @Benchmark
     fun myFun(bh: Blackhole) {
+        for (i in 0..10) println("ok")
         bh.consume(1)
     }
 }
